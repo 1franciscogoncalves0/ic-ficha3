@@ -1,0 +1,4 @@
+Comandos de Git – Tomás Braga
+git branch: lista, cria ou apaga ramos.
+git switch: muda de ramo.
+git merge: junta outro ramo ao ramo atual.
