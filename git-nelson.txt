@@ -1,0 +1,4 @@
+Comandos de Git – Nelson Forte
+git status: mostra o estado dos ficheiros.
+git log --oneline: mostra o histórico, um commit por linha.
+git diff: mostra as alterações ainda não preparadas.
