@@ -1,0 +1,4 @@
+Máquinas virtuais (Ficha 2)
+sudo apt update: atualiza a lista de pacotes disponíveis.
+sudo apt upgrade -y: instala as versões novas dos pacotes já instalados.
+uname -r: mostra a versão do kernel em uso.
