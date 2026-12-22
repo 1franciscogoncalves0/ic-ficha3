@@ -2,3 +2,4 @@ Linha de comandos (Ficha 1)
 pwd: mostra o caminho da pasta atual.
 ls -l: lista o conteúdo da pasta com detalhes (permissões, tamanho, data).
 cd: muda para outra pasta.
+mkdir: cria uma pasta nova.
