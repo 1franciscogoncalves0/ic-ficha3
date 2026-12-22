@@ -2,3 +2,4 @@ Comandos de Git - Guilherme Teles
 git init: cria um repositório Git na pasta atual.
 git add: coloca alterações na área de preparação.
 git commit -m:regista as alterações preparadas num commit, com uma mensagem.
+git push: envia os commits locais para o GitHub.
